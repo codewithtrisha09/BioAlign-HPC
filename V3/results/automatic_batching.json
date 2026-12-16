@@ -1,0 +1,10 @@
+{
+    "batches": 1,
+    "kernel_seconds": 0.309934204,
+    "end_to_end_seconds": 1.1366715999999997,
+    "peak_workspace_mib": 11.455535888671875,
+    "gcups": 0.8876884075692401,
+    "available_gpu_mib": 14913,
+    "selected_budget_mib": 256,
+    "correct": true
+}

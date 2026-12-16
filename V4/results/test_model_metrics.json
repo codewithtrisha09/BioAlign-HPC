@@ -1,0 +1,9 @@
+{
+    "model": "Linear_Regression",
+    "test_mae": 0.1612273779271777,
+    "test_rmse": 0.3744425682229659,
+    "test_r2": 0.6812217471142396,
+    "selection_accuracy_percent": 83.33333333333334,
+    "mean_regret_percent": 0.555553525802773,
+    "total_regret_seconds": 0.04087788749984611
+}

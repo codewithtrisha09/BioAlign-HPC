@@ -1,0 +1,13 @@
+streamlit>=1.50,<2
+fastapi
+uvicorn
+plotly
+python-multipart
+httpx
+biopython
+parasail
+numpy
+pandas
+matplotlib
+scikit-learn==1.6.1
+joblib==1.6.0

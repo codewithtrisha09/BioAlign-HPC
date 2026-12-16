@@ -1,0 +1,8 @@
+protein,accession,length,score,reference_score,identity,query_coverage,target_coverage,matches,mismatches,gaps,passed
+human_alpha,sp|P69905|HBA_HUMAN,142,733,733,100.0,100.0,100.0,142,0,0,True
+mouse_alpha,sp|P01942|HBA_MOUSE,142,648,648,85.9155,100.0,100.0,122,20,0,True
+bovine_alpha,sp|P01966|HBA_BOVIN,142,644,644,88.0282,100.0,100.0,125,17,0,True
+rat_alpha,sp|P01946|HBA_RAT,142,587,587,78.169,100.0,100.0,111,31,0,True
+mouse_beta,sp|P02088|HBB1_MOUSE,147,291,291,42.7586,97.8873,97.2789,62,75,8,True
+human_beta,sp|P68871|HBB_HUMAN,147,288,288,43.4483,97.8873,97.2789,63,74,8,True
+bovine_beta,sp|P02070|HBB_BOVIN,145,285,285,43.1507,98.5915,99.3103,63,75,8,True

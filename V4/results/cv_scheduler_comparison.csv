@@ -1,0 +1,5 @@
+model,selection_accuracy_percent,mean_regret_percent,total_regret_seconds,total_runtime,oracle_runtime
+Linear_Regression,100.0,0.0,0.0,1.3128440474996517,1.3128440474996517
+Decision_Tree,100.0,0.0,0.0,1.3128440474996517,1.3128440474996517
+Random_Forest,100.0,0.0,0.0,1.3128440474996517,1.3128440474996517
+Gradient_Boosting,100.0,0.0,0.0,1.3128440474996517,1.3128440474996517

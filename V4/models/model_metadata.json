@@ -1,0 +1,68 @@
+{
+    "model": "Linear_Regression",
+    "features": [
+        "query_length",
+        "database_size",
+        "mean_target_length",
+        "min_target_length",
+        "max_target_length",
+        "std_target_length",
+        "total_residues",
+        "total_dp_cells",
+        "length_cv",
+        "estimated_gpu_workspace_mib",
+        "cpu_threads",
+        "distribution",
+        "backend"
+    ],
+    "numeric_features": [
+        "query_length",
+        "database_size",
+        "mean_target_length",
+        "min_target_length",
+        "max_target_length",
+        "std_target_length",
+        "total_residues",
+        "total_dp_cells",
+        "length_cv",
+        "estimated_gpu_workspace_mib",
+        "cpu_threads"
+    ],
+    "categorical_features": [
+        "distribution",
+        "backend"
+    ],
+    "target": "wall_seconds",
+    "gpu": "Tesla T4",
+    "cpu_threads": 2,
+    "training_workloads": 18,
+    "testing_workloads": 6,
+    "train_workload_ids": [
+        "q150_n1000_mixed",
+        "q150_n1000_short",
+        "q150_n500_long",
+        "q150_n500_mixed",
+        "q150_n50_medium",
+        "q300_n1000_medium",
+        "q300_n1000_short",
+        "q300_n50_mixed",
+        "q50_n1000_long",
+        "q50_n1000_medium",
+        "q50_n1000_short",
+        "q50_n200_short",
+        "q50_n50_mixed",
+        "q800_n1000_medium",
+        "q800_n200_medium",
+        "q800_n200_mixed",
+        "q800_n200_short",
+        "q800_n50_short"
+    ],
+    "test_workload_ids": [
+        "q150_n1000_medium",
+        "q300_n500_medium",
+        "q300_n50_long",
+        "q500_n200_long",
+        "q50_n500_mixed",
+        "q800_n1000_long"
+    ]
+}

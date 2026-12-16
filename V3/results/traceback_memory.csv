@@ -1,0 +1,9 @@
+length,version,peak_rss_mib,reduction_percent
+500,V2_Traceback,6.5,0.0
+500,V3_Compact,3.8359375,40.98557692307693
+1000,V2_Traceback,17.375,0.0
+1000,V3_Compact,4.125,76.2589928057554
+2000,V2_Traceback,60.375,0.0
+2000,V3_Compact,7.0,88.40579710144928
+5000,V2_Traceback,360.625,0.0
+5000,V3_Compact,27.125,92.47833622183708

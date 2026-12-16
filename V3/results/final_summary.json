@@ -1,0 +1,10 @@
+{
+    "gpu_speedup_vs_v2": 1.708973506184469,
+    "gpu_speedup_vs_cpu": 5.6366338155806,
+    "gpu_peak_gcups": 1.538886339,
+    "simd_peak_speedup": 2.332651913252855,
+    "traceback_peak_rss_reduction": 92.47833622183708,
+    "gpu_workspace_reduction": 82.54549976292434,
+    "compact_traceback_tests": 900,
+    "compact_traceback_passed": 900
+}

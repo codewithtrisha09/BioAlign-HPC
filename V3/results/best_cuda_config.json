@@ -1,0 +1,8 @@
+{
+    "memory_type": "Global_Memory",
+    "block_size": 32,
+    "kernel_seconds": 0.309441437,
+    "gcups": 0.889101999,
+    "gpu": "Tesla T4",
+    "database_size": 1000
+}

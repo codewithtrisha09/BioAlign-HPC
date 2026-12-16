@@ -1,0 +1,14 @@
+{
+    "selected_model": "Linear_Regression",
+    "independent_workloads": 8,
+    "selection_accuracy_percent": 50.0,
+    "mean_regret_percent": 14.955843289641813,
+    "oracle_total_seconds": 7.795603976000621,
+    "adaptive_total_seconds": 8.869970665000892,
+    "adaptive_estimated_total_with_overhead": 9.284493783001835,
+    "static_simd_total_seconds": 8.862935129000562,
+    "speedup_vs_static_simd": 0.9992068140621827,
+    "speedup_vs_simd_with_overhead": 0.954595407799931,
+    "mean_inference_ms": 15.043332000004739,
+    "all_correct": true
+}
