@@ -1,4 +1,5 @@
 # BioAlign-HPC
+https://bioalign-hpc.streamlit.app
 
 ### Intelligent High-Performance Biological Sequence Alignment
 
@@ -145,6 +146,16 @@ Google Colab, NVIDIA Tesla T4 GPU and Intel Xeon CPU.
 - GPU kernel and wall-time measurements differ.
 - Public demonstration uses bounded workloads.
 - Not clinically validated.
+
+## 🚀 Live Demo
+
+[![Streamlit App](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://bioalign-hpc.streamlit.app)
+
+**[Launch BioAlign-HPC](https://bioalign-hpc.streamlit.app)**
+
+Try biological sequence alignment, interactive performance dashboards and ML-based backend selection directly in your browser.
+
+> The hosted demo uses CPU execution. CUDA acceleration is available through the source implementation. The app may take a moment to wake up after inactivity.
 
 ## Acknowledgements
 
